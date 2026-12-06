@@ -2,7 +2,7 @@
 
 Version history records implemented functionality and documentation changes. Development objectives and possible future work are described in the README.
 
-## Unreleased
+## 0.1.0 - 2026-12-06
 
 ### Included in the initial scope
 
